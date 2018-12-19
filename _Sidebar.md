@@ -1,9 +1,6 @@
-# DEM.Net wiki
-* [Home][home]
-# test
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
-
-[home]: https://github.com/xfischer/DEM.Net/wiki/Home
-[techdocs]: https://github.com/xfischer/DEM.Net/wiki/Technical-documentation
-[usermanual]: https://github.com/xfischer/DEM.Net/wiki/User-manual
+# DEM.net wiki
+- [FAQ](faq)
+- Technical Documentation
+  - [page2](page2)
+  - [page3](page3)
+- How do I ?
