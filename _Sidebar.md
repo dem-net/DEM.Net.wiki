@@ -1,5 +1,5 @@
 # DEM.net wiki
-- [FAQ](faq)
+- [FAQ](FAQ)
 - Technical Documentation
   - [page2](page2)
   - [page3](page3)
