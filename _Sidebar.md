@@ -1,6 +1,7 @@
 # DEM.Net wiki
 * [Home][home]
-** [Technical documentation][techdocs]
+# test
+* [Technical documentation][techdocs]
 * [User manual][usermanual]
 
 [home]: https://github.com/xfischer/DEM.Net/wiki/Home
